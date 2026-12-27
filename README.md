@@ -15,9 +15,11 @@
 
 ## 👋 A propos de moi
 
-Actuellement en **M2 Algorithmique et Modélisation** à l'Interface des Sciences, Paris-Saclay (formation continue), je développe en parallèle des projets **freelance** en Symfony, PHP, JavaScript, MySQL et React.js. Mon parcours universitaire m'a aussi donné une solide base en **Python** et **Java**, avec des projets techniques en systèmes distribués et algorithmique (simulation réseau, méthodes de ranking par chaînes de Markov).
+Actuellement étudiant en **Master 2 Algorithmique et Modélisation à l'Université Paris-Saclay**, je m'intéresse particulièrement à l'**intelligence artificielle**, au **Machine Learning**, au **Deep Learning** et aux technologies liées aux **LLM, RAG et agents IA**.
 
-Je recherche un **stage de fin d'études de 6 mois à partir de mars 2027**, idéalement sur un poste de développeur full-stack ou backend.
+Je développe des projets personnels et freelance en parallèle de mes études, notamment un assistant **Text-to-SQL intégrant l'API OpenAI**, ainsi que des applications web avec **Symfony, PHP, JavaScript et MySQL**. Mon parcours universitaire me permet également de développer mes connaissances en algorithmique, optimisation et réseaux de neurones.
+
+Je suis actuellement à la recherche d'un **stage de fin d'études de 6 mois à partir d'avril 2027**, principalement dans les domaines de l'**IA, du Machine Learning et de l'IA générative**, notamment autour des LLM et de leurs applications concrètes.
 
 <br>
 
