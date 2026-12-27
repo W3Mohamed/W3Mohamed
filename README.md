@@ -1,7 +1,7 @@
 <h1 align="center">Mohamed Benachenhou</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=D%C3%A9veloppeur+Full-Stack;M2+Algorithmique+%26+Mod%C3%A9lisation+-+Paris-Saclay;A+la+recherche+d%27un+stage+de+fin+d%27%C3%A9tudes" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=D%C3%A9veloppeur+IA;M2+Algorithmique+%26+Mod%C3%A9lisation+-+Paris-Saclay;A+la+recherche+d%27un+stage+de+fin+d%27%C3%A9tudes" alt="Typing SVG" />
 </p>
 
 <div align="center">
@@ -61,6 +61,8 @@ Je suis actuellement à la recherche d'un **stage de fin d'études de 6 mois à 
 
 **Freelance / Web**
 - [El Wakil Immobilier](https://github.com/W3Mohamed/Real-Estate-ElWakil) — Plateforme immobilière développée avec Symfony et MySQL, permettant de publier des biens et de gérer les clients.
+- [Assistant IA Text-to-SQL](https://github.com/W3Mohamed/Real-Estate-ElWakil/tree/feature/ai-sql-assistant) — Intégration d'un LLM via l'API OpenAI pour convertir des questions en langage naturel en requêtes SQL, les exécuter et afficher les résultats dans une interface web.
+- [CROUS Telegram Notifier](https://github.com/W3Mohamed/Notification-Crous) — Bot Python automatisant la surveillance des disponibilités de logements CROUS et envoyant des notifications Telegram dès qu'un nouveau logement est disponible.
 - [PostIt](https://github.com/W3Mohamed/post-it) — API REST développée avec Express.js pour créer, gérer et organiser des publications et notes.
 - [Site Vitrine Moderne](https://github.com/W3Mohamed/coach) — Site vitrine responsive réalisé avec React.js offrant une interface moderne et fluide.
 
