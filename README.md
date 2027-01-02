@@ -67,6 +67,7 @@ Je suis actuellement à la recherche d'un **stage de fin d'études de 6 mois à 
 - [Site Vitrine Moderne](https://github.com/W3Mohamed/coach) — Site vitrine responsive réalisé avec React.js offrant une interface moderne et fluide.
 
 **Académique / Algorithmique**
+- [Système de Gestion Hôtelière (PFE)](https://github.com/W3Mohamed/Hotel-PFE-Symfony) — Application web complète (Symfony, MySQL, EasyAdmin) avec assistant IA conversationnel basé sur un pipeline RAG (FastAPI, Qdrant, OpenAI). Réservation multi-chambres, services additionnels, emails automatisés et back-office admin. Chatbot évalué avec RAGAS
 - [Simulation MAC (Medium Access Control)](https://github.com/W3Mohamed/Projet-Simulation) — Projet M1 en Python simulant des protocoles d'accès au médium partagé en réseau.
 - [Ranking par chaînes de Markov](https://github.com/W3Mohamed/Projet-Ranking) — Projet M1 en C implémentant une méthode de ranking basée sur des matrices et chaînes de Markov.
 - [Efficacité énergétique d'un programme](https://github.com/W3Mohamed/TER-M1-efficacite-energetique) — Étude en Rust de différentes implémentations de la multiplication de matrices et comparaison de leur consommation énergétique.
